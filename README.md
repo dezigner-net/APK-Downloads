@@ -5,6 +5,7 @@ Download signed Android installation files published by **dezigner-net**.
 | App | Platform | Download |
 | --- | --- | --- |
 | Raccoon Retreat | Android TV and Google TV | [Download RaccoonRetreat.apk](https://github.com/dezigner-net/APK-Downloads/releases/download/latest/RaccoonRetreat.apk) |
+| Secret Casino | Android phones, tablets, Android TV and Google TV | [Download SecretCasino.apk](https://github.com/dezigner-net/APK-Downloads/releases/download/latest/SecretCasino.apk) |
 
 ## Getting updates
 
